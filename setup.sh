@@ -1,5 +1,7 @@
 #!/bin/bash
 
+mkdir -p redirect_logs
+
 # about using podman-compose (instead of docker compose)
 # https://github.com/containers/podman-compose
 # about use specific podman-compose version (due to old podman version)
