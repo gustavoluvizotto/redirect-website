@@ -1,0 +1,4 @@
+pip-autoremove==0.10.0
+podman-compose==0.1.11
+python-dotenv==0.21.1
+PyYAML==6.0

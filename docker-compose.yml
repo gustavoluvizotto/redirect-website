@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+    redirect:
+        container_name: redirect
+        image: redirect
+        build:
+            context: .
+            dockerfile: Dockerfile
+        restart: always
+        ports:
+            - "80:80"
+        volumes:
+            - "./redirect_log/:/redirect_log/"
