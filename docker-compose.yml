@@ -11,4 +11,4 @@ services:
         ports:
             - "80:80"
         volumes:
-            - "./redirect_log/:/redirect_log/"
+            - "./logs/:/var/log/nginx"

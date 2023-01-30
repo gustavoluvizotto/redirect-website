@@ -1,6 +1,6 @@
 #!/bin/bash
 
-mkdir -p redirect_logs
+mkdir -p logs
 
 # about using podman-compose (instead of docker compose)
 # https://github.com/containers/podman-compose
