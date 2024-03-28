@@ -1,3 +1,3 @@
 #!/bin/bash
 
-venv/bin/podman-compose up --build
+venv/bin/podman-compose up --build -d
